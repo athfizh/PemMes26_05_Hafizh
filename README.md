@@ -38,8 +38,8 @@ PemMes26_05_Hafizh/
 ```
 
 Konvensi penamaan notebook di tiap folder:
-- `JS0X-0Y.ipynb` — notebook lab ke-Y pada modul `JS0X`
-- `JS0X-TugasLabZ.ipynb` — notebook tugas lab pada modul `JS0X`
+- `JS0X-0Y.ipynb`: notebook lab ke-Y pada modul `JS0X`
+- `JS0X-TugasLabZ.ipynb`: notebook tugas lab pada modul `JS0X`
 
 ---
 
@@ -58,7 +58,7 @@ Konvensi penamaan notebook di tiap folder:
 | `JS09` | Approximate Nearest Neighbors | ANNOY, FAISS, HNSW (`hnswlib`) | [JS09](./JS09) | Selesai |
 | `JS10` | Artificial Neural Network | Perceptron, MLP / ANN | [JS10](./JS10) | Selesai |
 | `JS11` | Convolutional Neural Network | CNN dasar & klasifikasi citra | [JS11](./JS11) | Selesai |
-| `JS12` | ML Pipeline & Deployment | Pipeline & penyajian model | — | Coming Soon |
+| `JS12` | ML Pipeline & Deployment | Pipeline & penyajian model |: | Coming Soon |
 
 ---
 
@@ -96,7 +96,7 @@ jupyter notebook
 
 ## Author
 
-**Athaulla Hafizh** — D-IV Teknik Informatika, Politeknik Negeri Malang
+**Athaulla Hafizh**: D-IV Teknik Informatika, Politeknik Negeri Malang
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
